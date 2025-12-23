@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Tic-Tac-Toe</h1>
+        
+        <div class="game-controls">
+            <button id="mode-btn" class="mode-btn">Play vs Computer</button>
+            <button id="reset-btn" class="reset-btn">New Game</button>
+            <a href="index.html" class="home-btn">Home</a>
+        </div>
+        
+        <div class="game-info">
+            <p id="status">Player X's Turn</p>
+            <div class="score">
+                <div class="score-item">
+                    <span>Player X: </span>
+                    <span id="score-x">0</span>
+                </div>
+                <div class="score-item">
+                    <span>Player O: </span>
+                    <span id="score-o">0</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="game-board" id="game-board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+

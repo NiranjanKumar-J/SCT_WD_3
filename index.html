@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe - Welcome</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="welcome-container">
+        <div class="welcome-content">
+            <h1>Welcome to Tic-Tac-Toe!</h1>
+            
+            <div class="rules-section">
+                <h2>Game Rules</h2>
+                <div class="rules-list">
+                    <div class="rule-item">
+                        <span class="rule-number">1</span>
+                        <p>The game is played on a 3x3 grid (9 squares total).</p>
+                    </div>
+                    <div class="rule-item">
+                        <span class="rule-number">2</span>
+                        <p>Player X goes first, followed by Player O (or the Computer).</p>
+                    </div>
+                    <div class="rule-item">
+                        <span class="rule-number">3</span>
+                        <p>Players take turns placing their mark (X or O) in an empty cell by clicking on it.</p>
+                    </div>
+                    <div class="rule-item">
+                        <span class="rule-number">4</span>
+                        <p>The first player to get 3 of their marks in a row (horizontally, vertically, or diagonally) wins the game.</p>
+                    </div>
+                    <div class="rule-item">
+                        <span class="rule-number">5</span>
+                        <p>If all 9 cells are filled and no player has 3 in a row, the game ends in a draw.</p>
+                    </div>
+                    <div class="rule-item">
+                        <span class="rule-number">6</span>
+                        <p>You can play against another player or challenge the computer!</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="game-modes">
+                <h3>Game Modes</h3>
+                <div class="mode-cards">
+                    <div class="mode-card">
+                        <div class="mode-icon">👥</div>
+                        <h4>Player vs Player</h4>
+                        <p>Play against a friend on the same device. Take turns making moves!</p>
+                    </div>
+                    <div class="mode-card">
+                        <div class="mode-icon">🤖</div>
+                        <h4>Player vs Computer</h4>
+                        <p>Challenge the AI! The computer will make strategic moves to try and beat you.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <button id="play-btn" class="play-btn">Let's Play!</button>
+        </div>
+    </div>
+    
+    <script>
+        document.getElementById('play-btn').addEventListener('click', function() {
+            window.location.href = 'game.html';
+        });
+    </script>
+</body>
+</html>
